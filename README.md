@@ -73,9 +73,9 @@ interface Profile {
 | Project | Architecture & Scope | Core Stack |
 |:---|:---|:---|
 | [**KeyHybrid**](https://github.com/in100tiva/KeyHybrid) | Zero-knowledge vault for AI provider keys + local OpenAI-compatible gateway: virtual tokens, AES-256-GCM at rest, multimodal proxy (`/v1/chat`, `/v1/audio`, `/v1/videos`) | Go, Rust, Tauri, Svelte |
-| [**Phone Webcam**](https://github.com/in100tiva/webcam) | Turns a phone into a system webcam over WiFi: WebSocket streaming, virtual camera driver, signed installers for Linux, Windows and Android | Electron, Node.js, FFmpeg |
-| [**whitelist-proxy**](https://github.com/in100tiva/whitelist-proxy) | Local HTTP/HTTPS proxy with allow/deny rules, live configuration and a web UI for non-technical operators | Go, concurrency, networking |
-| [**mvp-vale**](https://github.com/in100tiva/mvp-vale) | Mobile-first salary-advance management: employee requests, approval workflow and balance tracking | React, Vite |
+| [**cais**](https://github.com/in100tiva/cais) | Single-binary self-hosted deploy platform: deploys from git or an image, builds without a Dockerfile, automatic HTTPS (Let's Encrypt), zero-downtime swaps and a web panel in 6 languages, all on SQLite | Rust, Docker, Preact |
+| [**PocketVPS**](https://github.com/in100tiva/pocketvps) | Turns any Android phone into a small Docker server: no root, no KVM, compatible with the Docker CLI and Compose | Kotlin, Go, PRoot |
+| [**Prumo**](https://github.com/luanpdd/prumo) | Production engineering harness for AI coding agents: 288 blueprints in 6 modular Content Packs, 10-layer Supabase armor, zero-LLM codebase map and 24 deterministic gates | JavaScript, MCP |
 
 </div>
 
